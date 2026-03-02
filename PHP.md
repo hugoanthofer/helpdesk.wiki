@@ -2,9 +2,9 @@
 C'est une façon de définir une liste de valeurs fixes et limitées. Au lieu d'utiliser des chaînes de caractères ou des constantes partout, tu crées un type avec des valeurs prédéfinies.
 
 ### 🔴 Sans enum (l'ancienne façon)
-php$status = "ouvert";      // rien n'empêche d'écrire
-$status = "ouvvert";     // ← faute de frappe, pas d'erreur !
-$status = "n'importe quoi"; // ← aucun contrôle
+`php$status = "ouvert";      // rien n'empêche d'écrire`
+`$status = "ouvvert";     // ← faute de frappe, pas d'erreur !`
+`$status = "n'importe quoi"; // ← aucun contrôle`
 
 ### ✅ Avec enum (la bonne façon)
 phpenum Status {
