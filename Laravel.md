@@ -1,9 +1,9 @@
-<html>
+``<html>
 <body>
 <!--StartFragment--><h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">🎯 C'est quoi une migration ?</h2>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">C'est le <strong>contrôle de version de ta base de données</strong>. Au lieu de créer les tables manuellement dans phpMyAdmin, tu les décris en PHP. Tout le monde sur le projet a la même base de données automatiquement.</p>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">📁 Structure d'une migration</h2>
+<h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">📁 Structure d'une migration</h3>
 <p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Chaque migration a <strong>2 méthodes</strong> :</p>
 <div class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg"><div class="sticky opacity-0 group-hover/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
   items-center
@@ -31,7 +31,7 @@
 </span></span><span><span>    </span><span class="token token" style="color: rgb(110, 118, 135);">// → supprimer/remettre à l'état d'avant</span><span>
 </span></span><span><span></span><span class="token token" style="color: rgb(43, 48, 59);">}</span></span></code></pre></div></div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">⚡ Commandes essentielles</h2>
+<h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">⚡ Commandes essentielles</h3>
 <div class="overflow-x-auto w-full px-2 mb-6">
 Commande | Action
 -- | --
@@ -44,7 +44,7 @@ php artisan migrate:status | Voir quelles migrations ont tourné
 
 </div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">✏️ Modificateurs utiles</h2>
+<h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">✏️ Modificateurs utiles</h3>
 <div class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-lg"><div class="sticky opacity-0 group-hover/copy:opacity-100 top-2 py-2 h-12 w-0 float-right"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10"><button class="inline-flex
   items-center
   justify-center
@@ -75,7 +75,7 @@ php artisan migrate:status | Voir quelles migrations ont tourné
 </span></span><span><span></span><span class="token token" style="color: rgb(0, 128, 128);">3.</span><span> create_comments_table
 </span></span><span><span></span><span class="token token" style="color: rgb(0, 128, 128);">4.</span><span> create_attachments_table</span></span></code></pre></div></div>
 <hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
-<h2 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">💡 À retenir</h2>
+<h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">💡 À retenir</h3>
 <ul class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3">
 <li class="whitespace-normal break-words pl-2"><strong>Ne jamais modifier</strong> une migration déjà exécutée en production → crée-en une nouvelle</li>
 <li class="whitespace-normal break-words pl-2"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">migrate:fresh</code> efface <strong>tout</strong> → à utiliser seulement en développement</li>
