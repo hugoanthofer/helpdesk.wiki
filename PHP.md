@@ -1,4 +1,4 @@
-🎯 C'est quoi une énumération ?
+## 🎯 C'est quoi une énumération ?
 C'est une façon de définir une liste de valeurs fixes et limitées. Au lieu d'utiliser des chaînes de caractères ou des constantes partout, tu crées un type avec des valeurs prédéfinies.
 
 🔴 Sans enum (l'ancienne façon)
