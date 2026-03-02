@@ -1,12 +1,12 @@
 ## 🎯 C'est quoi une énumération ?
 C'est une façon de définir une liste de valeurs fixes et limitées. Au lieu d'utiliser des chaînes de caractères ou des constantes partout, tu crées un type avec des valeurs prédéfinies.
 
-🔴 Sans enum (l'ancienne façon)
+### 🔴 Sans enum (l'ancienne façon)
 php$status = "ouvert";      // rien n'empêche d'écrire
 $status = "ouvvert";     // ← faute de frappe, pas d'erreur !
 $status = "n'importe quoi"; // ← aucun contrôle
 
-✅ Avec enum (la bonne façon)
+### ✅ Avec enum (la bonne façon)
 phpenum Status {
     case Ouvert;
     case EnCours;
@@ -17,7 +17,7 @@ phpenum Status {
 $status = Status::Ouvert; // ✅ valeur contrôlée
 $status = Status::Typo;   // ❌ erreur immédiate
 
-📦 Enum avec valeur (Backed Enum)
+### 📦 Enum avec valeur (Backed Enum)
 Tu peux associer une valeur string ou int à chaque case :
 phpenum Status: string {
     case Ouvert   = 'ouvert';
@@ -57,7 +57,7 @@ enum TicketCategory: string {
     case Question = 'question';
 }
 
-💡 Les avantages
+### 💡 Les avantages
 
 Sécurité → impossible de passer une valeur invalide
 Autocomplétion → VS Code te suggère les valeurs
